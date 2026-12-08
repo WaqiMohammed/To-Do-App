@@ -22,7 +22,7 @@ const App = () => {
     }
     if (input.trim() === "")  return;
     const newTask = {
-      id: Date.now,
+      id: Date.now(),
       text: input,
       priority: priority, 
       completed: false, 
